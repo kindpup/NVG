@@ -1713,6 +1713,7 @@ class ACM_NVGTubeView : GenericEntity
 		{
 			m_sFusionMaterial = thermalMaterial;
 			world.SetCameraPostProcessEffect(FUSION_CAMERA_INDEX, FUSION_PP_HDR_SLOT, PostProcessEffectType.HDR, FUSION_DEFAULT_HDR);
+			ACM_ThermalPlatformFix.Prepare(thermalMaterial);
 			world.SetCameraPostProcessEffect(FUSION_CAMERA_INDEX, FUSION_PP_THERMAL_SLOT, PostProcessEffectType.ThermalImaging, thermalMaterial);
 		}
 

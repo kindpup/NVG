@@ -4,7 +4,7 @@ GameEntity : "{D4BC1F7EC5C290A3}Prefabs/Characters/HeadGear/Hat_Boonie_US_01/Hat
   ParametricMaterialInstanceComponent "{5854DCD8F168E46E}" {
    AcceptHierarchyProperties 0x3ff 0
   }
-  ClothNodeStorageComponent "{686AEBE977907D0B}" {
+  ACM_ClothNodeStorageComponent "{686AEBE977907D0B}" {
    Attributes SCR_IdentityItemAttributeCollection "{686AEBE977907D39}" {
     ItemDisplayName UIInfo "{686AEBE977907D3B}" {
      Name "Tracer Tactical Head Strap"
@@ -64,7 +64,6 @@ GameEntity : "{D4BC1F7EC5C290A3}Prefabs/Characters/HeadGear/Hat_Boonie_US_01/Hat
      PivotID "Head"
      Offset -0.0024 0.0507 -0.1271
      Angles 0 180 0
-     Enabled 0
      Prefab "{9FB4E50CEF0518E1}Prefabs/Items/NVG/FPGPNVG/FPGPNVG FDE.et"
      AreaType ACM_NV_Slotted "{686AEBE97793B60D}" {
      }

@@ -209,6 +209,7 @@ class ACM_NVGThermalFlipComponent : ScriptComponent
 		else
 		{
 			m_World.SetCameraPostProcessEffect(cameraId, ACM_PP_HDR_SLOT, PostProcessEffectType.HDR, ACM_DEFAULT_HDR);
+			ACM_ThermalPlatformFix.Prepare(m_sThermalMaterial);
 			m_World.SetCameraPostProcessEffect(cameraId, ACM_PP_THERMAL_SLOT, PostProcessEffectType.ThermalImaging, m_sThermalMaterial);
 		}
 

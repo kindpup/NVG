@@ -844,6 +844,7 @@ class ACM_ThermalComponentV2 : SCR_GadgetComponent
 			world.SetCameraPostProcessEffect(camId, 4, PostProcessEffectType.Rain, "");
 			world.SetCameraPostProcessEffect(camId, 2, PostProcessEffectType.UnderWater, "");
 			
+			ACM_ThermalPlatformFix.Prepare(material);
 			world.SetCameraPostProcessEffect(camId, 11, PostProcessEffectType.ThermalImaging, material);
 			m_bSlot11Applied = true;
 
